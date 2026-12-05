@@ -1,0 +1,43 @@
+{
+	"name": "pi-theme-endfield",
+	"version": "1.0.0",
+	"description": "《明日方舟：终末地》工业编辑风配色移植到 Pi Coding Agent：奶油纸底、墨黑文字、五套强调色（谷地黄 / 武陵青 / 重燃赤 / 浸蓝 / 基石蓝）× 亮暗，共 10 个 TUI 主题。",
+	"keywords": [
+		"pi-package",
+		"pi",
+		"pi-coding-agent",
+		"theme",
+		"tui",
+		"endfield",
+		"arknights"
+	],
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/ymh0000123/pi-theme-endfield.git"
+	},
+	"homepage": "https://github.com/ymh0000123/pi-theme-endfield#readme",
+	"bugs": {
+		"url": "https://github.com/ymh0000123/pi-theme-endfield/issues"
+	},
+	"engines": {
+		"node": ">=18"
+	},
+	"files": [
+		"themes",
+		"scripts",
+		"docs",
+		"README.md",
+		"LICENSE"
+	],
+	"pi": {
+		"themes": [
+			"./themes/*.json"
+		]
+	},
+	"scripts": {
+		"build": "node scripts/build.mjs",
+		"check": "node scripts/check.mjs",
+		"test": "node scripts/build.mjs --check && node scripts/check.mjs"
+	}
+}
