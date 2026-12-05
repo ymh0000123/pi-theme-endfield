@@ -1,5 +1,9 @@
 # pi-theme-endfield
 
+[![check](https://github.com/ymh0000123/pi-theme-endfield/actions/workflows/check.yml/badge.svg)](https://github.com/ymh0000123/pi-theme-endfield/actions/workflows/check.yml)
+[![release](https://img.shields.io/github/v/release/ymh0000123/pi-theme-endfield?color=fff500&labelColor=101110)](https://github.com/ymh0000123/pi-theme-endfield/releases)
+[![license](https://img.shields.io/badge/license-MIT-101110?labelColor=e8e8e2)](LICENSE)
+
 《明日方舟：终末地》官网那套**工业编辑风**配色，移植成 [Pi Coding Agent](https://pi.dev) 的 TUI 主题：
 奶油纸底、墨黑文字、一个用来做信号的高饱和强调色。
 
